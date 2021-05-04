@@ -21,4 +21,20 @@ The following topics are available:
 
 Each topic has its own page as documentation.
 
+Currently used objects and their German names:
+- chips
+- send
+- pudding
+- gelatine
+- putzmittel
+- tomatendose
+
+Currently used locations and their German names:
+- kuechentisch
+- esstisch
+- couchtisch
+- regal
+- sofa
+- spuele
+
 
