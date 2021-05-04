@@ -8,7 +8,7 @@ Message definition:
 ```json
 {
   "source_id": String,
-  "timestamp": String,
+  "timestamp": Long,
   "capabilities": [Capability]
 }
 ```
