@@ -10,11 +10,11 @@ The following topics are available:
   Used to display text or icons via beamer.
 - [/robots/capabilities](wiki/Robot-Capabilities)  
   Used to publish robot capabilities.
-- [/robots/direction]()  
+- [/robots/direction](wiki/Robot-Direction)  
   Used to broadcast robots moving direction as linear and angular speed. 
-- [/robots/status]()  
+- [/robots/status](Robot-Status)  
   Current robot status is published.
-- [/robots/occupancy]()  
+- [/robots/occupancy](Robot-Occupancy)  
   Robots occupancy grid.
 
 Each topic has its own page as documentation.
