@@ -28,7 +28,7 @@ y_offset | **tbd**
 grid | 2d array with boolean values indicating which cell is blocked for the robot. <br>True means that the cell is occupied thus False means the cell is unoccupied.
 
 
-### Example
+## Example
 ```json
 {
   "source_id": "R_1",
