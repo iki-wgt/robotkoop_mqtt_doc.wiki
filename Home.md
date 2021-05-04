@@ -6,6 +6,8 @@ display system.
 The following topics are available:
 - [/dialogue/task](Dialogue-Task)  
   Used to request task execution from robot.
+- [/robots/task](Robots-Task)  
+  Used to request task execution from speech-interface.
 - [/dialogue/display](Dialogue-Display)  
   Used to display text or icons via beamer.
 - [/robots/capabilities](wiki/Robot-Capabilities)  
