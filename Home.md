@@ -4,9 +4,9 @@ This protocol is used to communicate between the robot, speech interfaces and
 the display system.
 
 The following topics are available:
-- [/dialogue/task]()  
+- [/dialogue/task](Dialogue-Task)  
   Used to request task execution from robot.
-- [/dialogue/display]()  
+- [/dialogue/display](Dialogue-Display)  
   Used to display text or icons via beamer.
 - [/robots/capabilities](wiki/Robot-Capabilities)  
   Used to publish robot capabilities.
