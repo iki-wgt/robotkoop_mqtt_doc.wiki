@@ -1,5 +1,3 @@
-# General Information
-
 Each message has a standardized header containing the keys *target_id*, *source_id* and *timestamp*. If the message is a broadcast, the 
 *target_id* must be removed.  
 *target_id* and *source_id* must be a string and the timestamp must be a long.  
