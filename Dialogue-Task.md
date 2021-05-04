@@ -23,7 +23,7 @@ priority | Task priority, can range from *1* to *5*. *1* is the highest priority
 type | Task type, current valid values are *bring*, *memorize*.
 parameter | Parameters needed by the robot to fulfill the task. The exact parameters needed is described in the following.
 
-## Parameters for Type
+## Parameters for Types
 
 ### bring
 The type *bring* issues a bring command to the robot. It will fetch a object from a location and deliver it to another location. If 
