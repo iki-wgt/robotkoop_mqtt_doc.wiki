@@ -1,0 +1,1 @@
+Via this topic, robots can communicate their capabilities. 
