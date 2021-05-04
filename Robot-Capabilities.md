@@ -35,7 +35,7 @@ description | Human readable description of the capability.
 parameter | A list of parameter that need to be included in the task message is order to allow the robot a execution of this capability.
 
 
-### Example
+## Example
 ```json
 {
   "source_id": "R_1",
