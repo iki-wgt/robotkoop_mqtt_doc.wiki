@@ -1,11 +1,6 @@
 Each message has a standardized header containing the keys *target_id*, *source_id* and *timestamp*. If the message is a broadcast, the 
 *target_id* must be removed.  
 *target_id* and *source_id* must be a string and the timestamp must be a long.  
-The values for those keys need to obey the following schemata:
-- target_id: (SI_[0-9]+, R_[0-9]+, PR_[0-9]+)
-- source_id: (SI_[0-9]+, R_[0-9]+, PR_[0-9]+)
-- timestamp: Unix time
-
 Thus the message header is defined as following:
 ```json
 {
@@ -14,6 +9,11 @@ Thus the message header is defined as following:
   "timestamp": <long>
 }
 ```
+key | Schemata | Description
+----|----------|------------
+target_id | SI_[0-9]+, R_[0-9]+, PR_[0-9]+ | Id of the client the message is address to.
+source_id | SI_[0-9]+, R_[0-9]+, PR_[0-9]+ | Id of the sending client.
+timestamp | - | Time of message generation as Unix time
 
 Example:
 ```json
