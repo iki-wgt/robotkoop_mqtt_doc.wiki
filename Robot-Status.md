@@ -50,7 +50,7 @@ The status type *progress* is being used to send progress updates regarding the 
 The *parameter* contains a list of performed action of the robot consisting of a performed action and a possible target object the action was 
 performed on.
 
-Parameter set
+Parameter set:
 ```json
 {
   "performed_actions": [PerformedAction]
