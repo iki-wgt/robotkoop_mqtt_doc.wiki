@@ -25,3 +25,5 @@ Example:
   "timestamp": 1552481472
 }
 ```
+
+Each topic has its own page as documentation.
