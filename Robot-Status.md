@@ -143,15 +143,17 @@ This example shows a status message of type *progress*. Other types look similar
   "timestamp": 1552481472,
   "task_id": "Task1236861",
   "type": "progress",
-  "parameter": [
-    {
-      "action": "goto",
-      "target": "Sofa"
-    },
-    {
-      "action": "found",
-      "target": "coke"
-    }
-  ]
+  "parameter": {
+    "performed_actions": [
+      {
+        "action": "goto",
+        "target": "Sofa"
+      },
+      {
+        "action": "found",
+        "target": "coke"
+      }
+    ]    
+  }
 }
 ```
