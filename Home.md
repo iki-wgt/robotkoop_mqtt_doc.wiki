@@ -23,7 +23,7 @@ Each topic has its own page as documentation.
 
 Currently used objects and their German names:
 - chips
-- send
+- senf
 - pudding
 - gelatine
 - putzmittel
