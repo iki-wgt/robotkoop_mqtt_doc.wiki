@@ -119,6 +119,22 @@ Key | Description
 object | Object name the robot does not know the location for.
 
 
+### alternatives
+With the status type *alternatives* the robot can tell the speech interface that it found alternative objects.
+
+Parameter set:
+```json
+{
+  "object": String,
+  "alternatives": [String]
+}
+```
+Key | Description
+----|------------
+object | Object for which the alternatives were found.
+alternatives | Alternative objects for the object specified in the *object* key.
+
+
 ## Example
 This example shows a status message of type *progress*. Other types look similar, only type and parameter fields are filled accordingly.
 ```json
