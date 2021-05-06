@@ -24,6 +24,9 @@ type | Task type, current valid value is *tts*.
 parameter | Parameters needed by the recipient to fulfill the task. The exact parameters needed is described in the following.
 
 ## Parameters for Types
+Available types:
+- [tts](#tts)
+- [person_detected](#person_detected)
 
 ### tts
 The type *tts* issues a speech synthesis task. The parameters contain the text to synthesize and a language tag. 
