@@ -21,6 +21,14 @@ type | Status type. Allowed types and their parameter payload is described in th
 parameter | Parameters needed to send additional information for the status type.
 
 ## Parameters for Types
+Available types:
+- [confirm](#confirm)
+- [missing_info](#missing_info)
+- [unkown](#unkown)
+- [progress](#progress)
+- [success](#success)
+- [assistance](#assistance)
+- [alternatives](#alternatives)
 
 ### confirm
 The type *confirm* is sent to acknowledge the receipt of a task message. The parameter field must be left empty.
