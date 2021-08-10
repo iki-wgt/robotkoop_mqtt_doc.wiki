@@ -31,6 +31,8 @@ Available types:
 - [alternatives](#alternatives)
 - todo -> dangerous object (param 1 object, param2 list of possible locations)
 - todo -> location unknown (param 1 object, param2 list of possible objects to place next to)
+- todo -> busy (robot is occupied, stall the user)
+- todo -> way blocked (robot way is blocked)
 
 ### confirm
 The type *confirm* is sent to acknowledge the receipt of a task message. The parameter field must be left empty.
