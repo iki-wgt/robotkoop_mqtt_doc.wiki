@@ -30,6 +30,7 @@ Available types:
 - [assistance](#assistance)
 - [alternatives](#alternatives)
 - todo -> dangerous object (param 1 object, param2 list of possible locations)
+- todo -> location unknown (param 1 object, param2 list of possible objects to place next to)
 
 ### confirm
 The type *confirm* is sent to acknowledge the receipt of a task message. The parameter field must be left empty.
