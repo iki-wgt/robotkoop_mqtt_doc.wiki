@@ -152,7 +152,19 @@ Json object to describe a performed action.
 
 ### anomaly_detected
 
+The status type *anomaly_detected* is used to inform if there where one or more anomalous objects found in a specific location
 
+Parameter set:
+```json
+{
+   "location":String
+   "obj":[String]
+}
+```
+Key | Description
+----|------------
+location | location where the anomaly was found
+objects | list of anomalous objects
 
 
 ## Example
