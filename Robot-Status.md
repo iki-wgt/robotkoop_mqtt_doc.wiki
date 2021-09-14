@@ -158,7 +158,7 @@ Parameter set:
 ```json
 {
    "location": String
-   "obj": [String]
+   "object": [String]
 }
 ```
 Key | Description
