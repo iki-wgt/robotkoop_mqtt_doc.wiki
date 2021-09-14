@@ -102,7 +102,6 @@ place | Robot is placing an object. | Name of the object to be placed.
 handover_start | Robot is starting an handover to a person. | Name of the person, if known just *user*.
 handover_completed | Robot completed the handover. | Name of the user, if known just *user*.
 way_blocked | robot cannot move to it's position | Name of the location that was the goal |
-anomaly_detected | Robot states that he found an anomaly | Name of the object that is detected as an anomaly |
 no_anomalies_found | Robot states that there are no anomalies in the scene | |
 
 ### success
@@ -158,7 +157,7 @@ Parameter set:
 ```json
 {
    "location": String
-   "object": [String]
+   "objects": [String]
 }
 ```
 Key | Description
