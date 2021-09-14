@@ -103,6 +103,8 @@ handover_start | Robot is starting an handover to a person. | Name of the person
 handover_completed | Robot completed the handover. | Name of the user, if known just *user*.
 way_blocked | robot cannot move to it's position | Name of the location that was the goal |
 no_anomalies_found | Robot states that there are no anomalies in the scene | |
+pause task | Robot states that it is pausing a task to do something else | Name of the task |
+resume task | Robot states that is is resuming a task | Name of the task |
 
 ### success
 The status type *success* is used to inform if the task finished successfully or was a failure.
