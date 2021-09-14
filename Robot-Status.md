@@ -28,6 +28,7 @@ Available types:
 - [progress](#progress)
 - [success](#success)
 - [assistance](#assistance)
+- [anomaly_detected](#anomaly_detected)
 
 - todo -> busy (robot is occupied, stall the user) -> not necessary since we are reporting what we are doing anyway anytime
 
@@ -148,6 +149,11 @@ Json object to describe a performed action.
   "location": String
 }
 ```
+
+### anomaly_detected
+
+
+
 
 ## Example
 This example shows a status message of type *progress*. Other types look similar, only type and parameter fields are filled accordingly.
