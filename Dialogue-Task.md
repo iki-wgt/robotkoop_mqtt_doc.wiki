@@ -27,6 +27,7 @@ parameter | Parameters needed by the robot to fulfill the task. The exact parame
 Available types:
 - [bring](#bring)
 - [memorize](#memorize)
+- [cleanup](#cleanup)
 
 ### bring
 The type *bring* issues a bring command to the robot. It will fetch a object from a location and deliver it to another location. If 
@@ -51,6 +52,20 @@ to | Location the object should be brought to.
 ### memorize
 When receiving a *memorize* task, the robot starts to memorize the object locations in the users flat. This task does not need any additional 
 information meaning the parameters must be left empty.
+
+### cleanup
+The type *cleanup* issues a cleanup task at the specified location
+
+Needed parameters are:
+```json
+{
+"target": String
+}
+```
+
+Key | Description
+----|------------
+target | Location that should be cleaned up
 
 
 ## Example
