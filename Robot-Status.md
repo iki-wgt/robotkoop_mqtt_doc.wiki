@@ -28,9 +28,7 @@ Available types:
 - [progress](#progress)
 - [success](#success)
 - [assistance](#assistance)
-- [alternatives](#alternatives)
-- todo -> dangerous object (param 1 object, param2 list of possible locations)
-- todo -> location unknown (param 1 object, param2 list of possible objects to place next to)
+
 - todo -> busy (robot is occupied, stall the user)
 - todo -> way blocked (robot way is blocked)
 
@@ -118,22 +116,12 @@ Key | Description
 success | If set to true, the task was finished successfully. If it is false, the task was aborted to to a failure or could not be finished.
 
 
+
 ### assistance
-With the status type *assistance* the robot can ask the speech interface to get some information from the user regarding the location of an object.
+With the status type *assistance* the robot can tell the speech interface that it found alternative objects / locations
 
-Parameter set:
-```json
-{
-  "object": String
-}
-```
-Key | Description
-----|------------
-object | Object name the robot does not know the location for.
-
-
-### alternatives
-With the status type *alternatives* the robot can tell the speech interface that it found alternative objects.
+- dangerous object (param 1 object, param2 list of possible locations)
+- location unknown (param 1 object, param2 list of possible objects to place next to)
 
 Parameter set:
 ```json
