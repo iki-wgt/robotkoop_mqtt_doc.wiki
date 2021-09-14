@@ -30,7 +30,6 @@ Available types:
 - [assistance](#assistance)
 
 - todo -> busy (robot is occupied, stall the user) -> not necessary since we are reporting what we are doing anyway anytime
-- todo -> way blocked (robot way is blocked)
 
 ### confirm
 The type *confirm* is sent to acknowledge the receipt of a task message. The parameter field must be left empty.
