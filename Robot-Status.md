@@ -100,6 +100,7 @@ search | Robot searches for object, not in the database but in the real world. |
 not_found | Robot did not find an object. | Name of the object.
 search_alternatives | Robot searches for alternatives. | Name of the object for which alternatives are being sought.
 pick | Robot is picking an object. | Name of the object to be grasped.
+place | Robot is placing an object. | Name of the object to be placed.
 handover_start | Robot is starting an handover to a person. | Name of the person, if known just *user*.
 handover_completed | Robot completed the handover. | Name of the user, if known just *user*.
 
