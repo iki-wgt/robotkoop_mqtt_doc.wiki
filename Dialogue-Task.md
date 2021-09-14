@@ -59,9 +59,9 @@ The type *cleanup* issues a cleanup task at the specified location
 Needed parameters are:
 ```json
 {
-"from": String -> does not make sense here!
-"to": String -> only relevant parameter!
-"cleaning": String -> does not make sense here!
+"from": String ->does_not_make_sense_here!
+"to": String ->only_relevant_parameter!
+"cleaning": String ->does_not_make_sense_here!
 }
 ```
 
