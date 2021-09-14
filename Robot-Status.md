@@ -157,8 +157,8 @@ The status type *anomaly_detected* is used to inform if there where one or more 
 Parameter set:
 ```json
 {
-   "location":String
-   "obj":[String]
+   "location": String
+   "obj": [String]
 }
 ```
 Key | Description
