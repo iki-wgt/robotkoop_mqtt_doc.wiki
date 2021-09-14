@@ -53,19 +53,21 @@ to | Location the object should be brought to.
 When receiving a *memorize* task, the robot starts to memorize the object locations in the users flat. This task does not need any additional 
 information meaning the parameters must be left empty.
 
-### cleanup
+### clean
 The type *cleanup* issues a cleanup task at the specified location
 
 Needed parameters are:
 ```json
 {
-"target": String
+"from": String -> does not make sense here!
+"to": String -> only relevant parameter!
+"cleaning": String -> does not make sense here!
 }
 ```
 
 Key | Description
 ----|------------
-target | Location that should be cleaned up
+to | Location that should be cleaned up
 
 
 ## Example
