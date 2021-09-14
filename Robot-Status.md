@@ -118,16 +118,16 @@ success | If set to true, the task was finished successfully. If it is false, th
 
 
 ### assistance
-With the status type *assistance* the robot can tell the speech interface that it found alternative objects / locations
+With the status type *assistance* the robot can tell the speech interface which alternatives are possible for a certain type of request. This method can be used in two different scenarios:
 
-- dangerous object (param 1 object, param2 list of possible locations)
-- location unknown (param 1 object, param2 list of possible objects to place next to)
+1. The robot does not know where an object should be placed -> offers alternative objects where this object could be placed alongside with a corresponding location
+1. The requested object is not available. The robot offers alternative objects and their current location
 
 Parameter set:
 ```json
 {
   "object": String,
-  "alternatives": [Alternative]
+  "alternatives": [AlternativeObject]
   
 }
 ```
@@ -135,9 +135,9 @@ Parameter set:
 Key | Description
 ----|------------
 object | Object for which the alternatives were found.
-alternatives | Alternative objects for the object specified in the *object* key.
+AlternativeObject | A JSON object array containing alternative objects and their location
 
-#### Alternative
+#### AlternativeObject
 Json object to describe a performed action.
 
 ```json
