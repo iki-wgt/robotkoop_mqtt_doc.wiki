@@ -29,7 +29,7 @@ Available types:
 - [success](#success)
 - [assistance](#assistance)
 
-- todo -> busy (robot is occupied, stall the user)
+- todo -> busy (robot is occupied, stall the user) -> not necessary since we are reporting what we are doing anyway anytime
 - todo -> way blocked (robot way is blocked)
 
 ### confirm
@@ -101,6 +101,7 @@ pick | Robot is picking an object. | Name of the object to be grasped.
 place | Robot is placing an object. | Name of the object to be placed.
 handover_start | Robot is starting an handover to a person. | Name of the person, if known just *user*.
 handover_completed | Robot completed the handover. | Name of the user, if known just *user*.
+way_blocked | robot cannot move to it's position | Name of the location that was the goal |
 
 ### success
 The status type *success* is used to inform if the task finished successfully or was a failure.
