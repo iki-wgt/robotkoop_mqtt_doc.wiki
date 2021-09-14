@@ -127,14 +127,25 @@ Parameter set:
 ```json
 {
   "object": String,
-  "alternatives": [String]
+  "alternatives": [Alternative]
+  
 }
 ```
+
 Key | Description
 ----|------------
 object | Object for which the alternatives were found.
 alternatives | Alternative objects for the object specified in the *object* key.
 
+#### Alternative
+Json object to describe a performed action.
+
+```json
+{
+  "alternative_object": String,
+  "location": String
+}
+```
 
 ## Example
 This example shows a status message of type *progress*. Other types look similar, only type and parameter fields are filled accordingly.
