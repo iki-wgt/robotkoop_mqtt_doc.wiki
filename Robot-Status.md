@@ -148,6 +148,7 @@ Json object to describe a performed action.
 {
   "alternative_object": String,
   "location": String
+  "db_location": String
 }
 ```
 
