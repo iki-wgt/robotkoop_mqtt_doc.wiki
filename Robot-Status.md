@@ -131,6 +131,7 @@ Parameter set:
 ```json
 {
   "object": String,
+  "type": String
   "alternatives": [AlternativeObject]
   
 }
@@ -139,6 +140,7 @@ Parameter set:
 Key | Description
 ----|------------
 object | Object for which the alternatives were found.
+type | "no_location","not_available"
 AlternativeObject | A JSON object array containing alternative objects and their location
 
 #### AlternativeObject
